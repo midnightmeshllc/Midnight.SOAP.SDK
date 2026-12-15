@@ -148,4 +148,43 @@ public class PurchaseOrderService(Service1Soap _soap)
 
         return result;
     }
+
+
+    /// <summary>
+    /// Returns a list of purchase order item receipt warehouse records asynchronously via a SOAP request. 
+    /// ReturnData in the request body must be set to true to receive data back. If ReturnData is set to false, an error will be returned. The response here is a CSV styled string, that is aprsed into an object.
+    /// </summary>
+    /// <param name="auth"></param>
+    /// <param name="request"></param>
+    /// <returns><see cref="PurchaseOrderItemReceiptWarehouse"/></returns>
+    public async Task<List<PurchaseOrderItemReceiptWarehouse>> PurchaseOrderItemReceiptWarehouseListAsync(ValidationSoapHeader auth, PurchaseOrderItemWarehouseListRequestBody request)
+    {
+        ArgumentNullException.ThrowIfNull(request);
+
+        if (!request.ReturnData)
+        {
+            Log.Error("PurchaseOrderItemReceiptWarehouseListAsync failed because ReturnData is set to false. Set ReturnData to true to receive data back.");
+            return new List<PurchaseOrderItemReceiptWarehouse>();
+        }
+
+        Log.Information($"Converting {typeof(PurchaseOrderItemWarehouseListRequestBody)} to Xml");
+        Log.Information($"{typeof(PurchaseOrderItemWarehouseListRequestBody)}: {FileOutput.CreateXmlFromClass(request)}");
+
+        var inputXml = FileOutput.CreateXmlFromClass(request);
+        PurchaseOrderItemReceiptWarehouseListResponse response;
+
+        Log.Information($"Sending PurchaseOrderItemReceiptWarehouseListAsync SOAP request");
+
+        response = await _soap.PurchaseOrderItemReceiptWarehouseListAsync(new PurchaseOrderItemReceiptWarehouseListRequest
+        {
+            ValidationSoapHeader = auth,
+            inputXML = inputXml
+        });
+
+        Log.Information($"PurchaseOrderItemReceiptWarehouseListAsync Response (CSV): {response}");
+
+        var result = CsvParsing.ParseCsvToList<PurchaseOrderItemReceiptWarehouse>(response.PurchaseOrderItemReceiptWarehouseListResult);
+
+        return result;
+    }
 }
