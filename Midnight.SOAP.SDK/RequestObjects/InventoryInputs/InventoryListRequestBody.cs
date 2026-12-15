@@ -29,23 +29,33 @@ public class InventoryListInputParameter
 public class InventoryListItem
 {
     /// <summary>Gets or sets the item ID.</summary>
-    public int ItemID { get; set; }
+    public int? ItemID { get; set; }
+    public bool ShouldSerializeItemID() => ItemID.HasValue;
+
     /// <summary>Gets or sets the customer ID.</summary>
-    [XmlElement(IsNullable = true)]
     public int? CustomerID { get; set; }
+    public bool ShouldSerializeCustomerID() => CustomerID.HasValue;
+
     /// <summary>Gets or sets the item type name.</summary>
-    [XmlElement(IsNullable = true)]
     public string? ItemTypeName { get; set; }
+    public bool ShouldSerializeItemTypeName() => IsSet(ItemTypeName);
+
     /// <summary>Gets or sets the item code.</summary>
-    [XmlElement(IsNullable = true)]
     public string? ItemCode { get; set; }
+    public bool ShouldSerializeItemCode() => IsSet(ItemCode);
+
     /// <summary>Gets or sets the item name.</summary>
-    [XmlElement(IsNullable = true)]
     public string? ItemName { get; set; }
+    public bool ShouldSerializeItemName() => IsSet(ItemName);
+
     /// <summary>Gets or sets the item description.</summary>
-    [XmlElement(IsNullable = true)]
     public string? ItemDescription { get; set; }
+    public bool ShouldSerializeItemDescription() => IsSet(ItemDescription);
+
     /// <summary>Gets or sets a value indicating whether the item is active.</summary>
-    [XmlElement(IsNullable = true)]
     public bool? Active { get; set; }
+    public bool ShouldSerializeActive() => Active.HasValue;
+
+    /// <summary>Shared helper for determining whether a nullable string field has a meaningful value to serialize.</summary>
+    private static bool IsSet(string? value) => !string.IsNullOrEmpty(value);
 }
