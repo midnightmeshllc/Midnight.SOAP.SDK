@@ -131,7 +131,8 @@ using Midnight.SOAP.SDK.RequestObjects.OrderInputs;
 using Midnight.SOAP.SDK.RequestObjects.VersionInputs;
 
 
-var soapClient = SoapClient.Configure();
+// Production is default enum is not passed, other option is Sandbox
+var soapClient = SoapClient.Configure(SoapClientType.Production); 
 var authService = new AuthenticationService(soapClient);
 var customerService = new CustomerService(soapClient);
 var orderService = new OrderService(soapClient);

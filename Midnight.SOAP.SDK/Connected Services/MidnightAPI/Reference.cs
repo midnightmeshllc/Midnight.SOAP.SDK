@@ -16,170 +16,6 @@ namespace MidnightAPI
     public interface Service1Soap
     {
         
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PurchaseOrderUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> PurchaseOrderUpdateAsync(MidnightAPI.PurchaseOrderUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/DJBStatusUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> DJBStatusUpdateAsync(MidnightAPI.DJBStatusUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventorySummaryDataDump", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> InventorySummaryDataDumpAsync(MidnightAPI.InventorySummaryDataDumpRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PurchaseOrderItemReceiptWarehouseList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ItemRequestTypeList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> ItemRequestTypeListAsync(MidnightAPI.ItemRequestTypeListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/DJBList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> DJBListAsync(MidnightAPI.DJBListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ItemRequestNew", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> ItemRequestNewAsync(MidnightAPI.ItemRequestNewRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDetailEstimatedTime", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> OrderVersionDetailEstimatedTimeAsync(MidnightAPI.OrderVersionDetailEstimatedTimeRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDetailDelete", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> OrderVersionDetailDeleteAsync(MidnightAPI.OrderVersionDetailDeleteRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> OrderVersionDropListAsync(MidnightAPI.OrderVersionDropListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropInsert", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> OrderVersionDropInsertAsync(MidnightAPI.OrderVersionDropInsertRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> OrderVersionDropUpdateAsync(MidnightAPI.OrderVersionDropUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropDelete", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> OrderVersionDropDeleteAsync(MidnightAPI.OrderVersionDropDeleteRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> InventoryItemLotListAsync(MidnightAPI.InventoryItemLotListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotNew", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> InventoryItemLotNewAsync(MidnightAPI.InventoryItemLotNewRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> InventoryItemLotUpdateAsync(MidnightAPI.InventoryItemLotUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/_GetWebServiceVersion", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<string> _GetWebServiceVersionAsync();
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionInventoryInsert", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> OrderVersionInventoryInsertAsync(MidnightAPI.OrderVersionInventoryInsertRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLocationList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> InventoryItemLocationListAsync(MidnightAPI.InventoryItemLocationListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/WarehouseList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> WarehouseListAsync(MidnightAPI.WarehouseListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderBulkImport", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> OrderBulkImportAsync(MidnightAPI.OrderBulkImportRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PrintTemplatePreviewPrice", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> PrintTemplatePreviewPriceAsync(MidnightAPI.PrintTemplatePreviewPriceRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/WideFormatPreviewPrice", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> WideFormatPreviewPriceAsync(MidnightAPI.WideFormatPreviewPriceRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestNew", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> RequestNewAsync(MidnightAPI.RequestNewRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> RequestListAsync(MidnightAPI.RequestListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestStatusList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> RequestStatusListAsync(MidnightAPI.RequestStatusListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> RequestUpdateAsync(MidnightAPI.RequestUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestDelete", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> RequestDeleteAsync(MidnightAPI.RequestDeleteRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestAddAttachment", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> RequestAddAttachmentAsync(MidnightAPI.RequestAddAttachmentRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateDetailList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> EstimateDetailListAsync(MidnightAPI.EstimateDetailListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverInsert", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> RequestApproverInsertAsync(MidnightAPI.RequestApproverInsertRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> RequestApproverListAsync(MidnightAPI.RequestApproverListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> RequestApproverUpdateAsync(MidnightAPI.RequestApproverUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverDelete", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> RequestApproverDeleteAsync(MidnightAPI.RequestApproverDeleteRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestAttachmentList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> RequestAttachmentListAsync(MidnightAPI.RequestAttachmentListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/CustomerPostageAccountList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> CustomerPostageAccountListAsync(MidnightAPI.CustomerPostageAccountListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ContactTypeList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> ContactTypeListAsync(MidnightAPI.ContactTypeListRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateInsert", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> EstimateInsertAsync(MidnightAPI.EstimateInsertRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateUpdate", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> EstimateUpdateAsync(MidnightAPI.EstimateUpdateRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionOtherJobCostInsert", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> OrderVersionOtherJobCostInsertAsync(MidnightAPI.OrderVersionOtherJobCostInsertRequest request);
-        
-        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderOtherJobCostList", ReplyAction="*")]
-        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> OrderOtherJobCostListAsync(MidnightAPI.OrderOtherJobCostListRequest request);
-        
         [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionOtherJobCostUpdate", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
         System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostUpdateResponse> OrderVersionOtherJobCostUpdateAsync(MidnightAPI.OrderVersionOtherJobCostUpdateRequest request);
@@ -187,6 +23,10 @@ namespace MidnightAPI
         [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderShipmentNew", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
         System.Threading.Tasks.Task<MidnightAPI.OrderShipmentNewResponse> OrderShipmentNewAsync(MidnightAPI.OrderShipmentNewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/UpdateStandardServicePricing", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.UpdateStandardServicePricingResponse> UpdateStandardServicePricingAsync(MidnightAPI.UpdateStandardServicePricingRequest request);
         
         [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderNew", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
@@ -527,13 +367,177 @@ namespace MidnightAPI
         [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PurchaseOrderList", ReplyAction="*")]
         [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
         System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderListResponse> PurchaseOrderListAsync(MidnightAPI.PurchaseOrderListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PurchaseOrderUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> PurchaseOrderUpdateAsync(MidnightAPI.PurchaseOrderUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/DJBStatusUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> DJBStatusUpdateAsync(MidnightAPI.DJBStatusUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventorySummaryDataDump", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> InventorySummaryDataDumpAsync(MidnightAPI.InventorySummaryDataDumpRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PurchaseOrderItemReceiptWarehouseList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ItemRequestTypeList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> ItemRequestTypeListAsync(MidnightAPI.ItemRequestTypeListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/DJBList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> DJBListAsync(MidnightAPI.DJBListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ItemRequestNew", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> ItemRequestNewAsync(MidnightAPI.ItemRequestNewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDetailEstimatedTime", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> OrderVersionDetailEstimatedTimeAsync(MidnightAPI.OrderVersionDetailEstimatedTimeRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDetailDelete", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> OrderVersionDetailDeleteAsync(MidnightAPI.OrderVersionDetailDeleteRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> OrderVersionDropListAsync(MidnightAPI.OrderVersionDropListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropInsert", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> OrderVersionDropInsertAsync(MidnightAPI.OrderVersionDropInsertRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> OrderVersionDropUpdateAsync(MidnightAPI.OrderVersionDropUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionDropDelete", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> OrderVersionDropDeleteAsync(MidnightAPI.OrderVersionDropDeleteRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> InventoryItemLotListAsync(MidnightAPI.InventoryItemLotListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotNew", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> InventoryItemLotNewAsync(MidnightAPI.InventoryItemLotNewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLotUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> InventoryItemLotUpdateAsync(MidnightAPI.InventoryItemLotUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/_GetWebServiceVersion", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<string> _GetWebServiceVersionAsync();
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionInventoryInsert", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> OrderVersionInventoryInsertAsync(MidnightAPI.OrderVersionInventoryInsertRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/InventoryItemLocationList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> InventoryItemLocationListAsync(MidnightAPI.InventoryItemLocationListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/WarehouseList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> WarehouseListAsync(MidnightAPI.WarehouseListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderBulkImport", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> OrderBulkImportAsync(MidnightAPI.OrderBulkImportRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/PrintTemplatePreviewPrice", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> PrintTemplatePreviewPriceAsync(MidnightAPI.PrintTemplatePreviewPriceRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/WideFormatPreviewPrice", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> WideFormatPreviewPriceAsync(MidnightAPI.WideFormatPreviewPriceRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestNew", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> RequestNewAsync(MidnightAPI.RequestNewRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> RequestListAsync(MidnightAPI.RequestListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestStatusList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> RequestStatusListAsync(MidnightAPI.RequestStatusListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> RequestUpdateAsync(MidnightAPI.RequestUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestDelete", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> RequestDeleteAsync(MidnightAPI.RequestDeleteRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestAddAttachment", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> RequestAddAttachmentAsync(MidnightAPI.RequestAddAttachmentRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateDetailList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> EstimateDetailListAsync(MidnightAPI.EstimateDetailListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverInsert", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> RequestApproverInsertAsync(MidnightAPI.RequestApproverInsertRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> RequestApproverListAsync(MidnightAPI.RequestApproverListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> RequestApproverUpdateAsync(MidnightAPI.RequestApproverUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestApproverDelete", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> RequestApproverDeleteAsync(MidnightAPI.RequestApproverDeleteRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/RequestAttachmentList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> RequestAttachmentListAsync(MidnightAPI.RequestAttachmentListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/CustomerPostageAccountList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> CustomerPostageAccountListAsync(MidnightAPI.CustomerPostageAccountListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/ContactTypeList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> ContactTypeListAsync(MidnightAPI.ContactTypeListRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateInsert", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> EstimateInsertAsync(MidnightAPI.EstimateInsertRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/EstimateUpdate", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> EstimateUpdateAsync(MidnightAPI.EstimateUpdateRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderVersionOtherJobCostInsert", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> OrderVersionOtherJobCostInsertAsync(MidnightAPI.OrderVersionOtherJobCostInsertRequest request);
+        
+        [System.ServiceModel.OperationContractAttribute(Action="http://vsmidnight.com/OrderOtherJobCostList", ReplyAction="*")]
+        [System.ServiceModel.XmlSerializerFormatAttribute(SupportFaults=true)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> OrderOtherJobCostListAsync(MidnightAPI.OrderOtherJobCostListRequest request);
     }
     
     /// <remarks/>
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://vsmidnight.com/")]
-    public partial class ValidationSoapHeader : object, System.ComponentModel.INotifyPropertyChanged
+    public partial class ValidationSoapHeader
     {
         
         private string devTokenField;
@@ -549,18 +553,6 @@ namespace MidnightAPI
             set
             {
                 this.devTokenField = value;
-                this.RaisePropertyChanged("DevToken");
-            }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName)
-        {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null))
-            {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
             }
         }
     }
@@ -569,7 +561,7 @@ namespace MidnightAPI
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.Xml.Serialization.XmlTypeAttribute(Namespace="http://vsmidnight.com/")]
-    public partial class OrderGetUpdate : object, System.ComponentModel.INotifyPropertyChanged
+    public partial class OrderGetUpdate
     {
         
         private int orderIDField;
@@ -671,7 +663,6 @@ namespace MidnightAPI
             set
             {
                 this.orderIDField = value;
-                this.RaisePropertyChanged("OrderID");
             }
         }
         
@@ -686,7 +677,6 @@ namespace MidnightAPI
             set
             {
                 this.versionIDField = value;
-                this.RaisePropertyChanged("VersionID");
             }
         }
         
@@ -701,7 +691,6 @@ namespace MidnightAPI
             set
             {
                 this.versionNameField = value;
-                this.RaisePropertyChanged("VersionName");
             }
         }
         
@@ -716,7 +705,6 @@ namespace MidnightAPI
             set
             {
                 this.orderDateField = value;
-                this.RaisePropertyChanged("OrderDate");
             }
         }
         
@@ -731,7 +719,6 @@ namespace MidnightAPI
             set
             {
                 this.customerIDField = value;
-                this.RaisePropertyChanged("CustomerID");
             }
         }
         
@@ -746,7 +733,6 @@ namespace MidnightAPI
             set
             {
                 this.customerNameField = value;
-                this.RaisePropertyChanged("CustomerName");
             }
         }
         
@@ -761,7 +747,6 @@ namespace MidnightAPI
             set
             {
                 this.emailAddressField = value;
-                this.RaisePropertyChanged("EmailAddress");
             }
         }
         
@@ -776,7 +761,6 @@ namespace MidnightAPI
             set
             {
                 this.userNameField = value;
-                this.RaisePropertyChanged("UserName");
             }
         }
         
@@ -791,7 +775,6 @@ namespace MidnightAPI
             set
             {
                 this.projectNameField = value;
-                this.RaisePropertyChanged("ProjectName");
             }
         }
         
@@ -806,7 +789,6 @@ namespace MidnightAPI
             set
             {
                 this.dropDateField = value;
-                this.RaisePropertyChanged("DropDate");
             }
         }
         
@@ -821,7 +803,6 @@ namespace MidnightAPI
             set
             {
                 this.actualDropField = value;
-                this.RaisePropertyChanged("ActualDrop");
             }
         }
         
@@ -836,7 +817,6 @@ namespace MidnightAPI
             set
             {
                 this.orderCloseDateField = value;
-                this.RaisePropertyChanged("OrderCloseDate");
             }
         }
         
@@ -851,7 +831,6 @@ namespace MidnightAPI
             set
             {
                 this.invoiceDateField = value;
-                this.RaisePropertyChanged("InvoiceDate");
             }
         }
         
@@ -866,7 +845,6 @@ namespace MidnightAPI
             set
             {
                 this.purchaseOrderNumberField = value;
-                this.RaisePropertyChanged("PurchaseOrderNumber");
             }
         }
         
@@ -881,7 +859,6 @@ namespace MidnightAPI
             set
             {
                 this.orderShipAddressField = value;
-                this.RaisePropertyChanged("OrderShipAddress");
             }
         }
         
@@ -896,7 +873,6 @@ namespace MidnightAPI
             set
             {
                 this.orderShipCSZField = value;
-                this.RaisePropertyChanged("OrderShipCSZ");
             }
         }
         
@@ -911,7 +887,6 @@ namespace MidnightAPI
             set
             {
                 this.orderCommentField = value;
-                this.RaisePropertyChanged("OrderComment");
             }
         }
         
@@ -926,7 +901,6 @@ namespace MidnightAPI
             set
             {
                 this.shippingCommentField = value;
-                this.RaisePropertyChanged("ShippingComment");
             }
         }
         
@@ -941,7 +915,6 @@ namespace MidnightAPI
             set
             {
                 this.jobProgressCodeField = value;
-                this.RaisePropertyChanged("JobProgressCode");
             }
         }
         
@@ -956,7 +929,6 @@ namespace MidnightAPI
             set
             {
                 this.jobPriorityIDField = value;
-                this.RaisePropertyChanged("JobPriorityID");
             }
         }
         
@@ -971,7 +943,6 @@ namespace MidnightAPI
             set
             {
                 this.orderJobTypeIDField = value;
-                this.RaisePropertyChanged("OrderJobTypeID");
             }
         }
         
@@ -986,7 +957,6 @@ namespace MidnightAPI
             set
             {
                 this.versionJobTypeField = value;
-                this.RaisePropertyChanged("VersionJobType");
             }
         }
         
@@ -1001,7 +971,6 @@ namespace MidnightAPI
             set
             {
                 this.versionSubTotalField = value;
-                this.RaisePropertyChanged("VersionSubTotal");
             }
         }
         
@@ -1016,7 +985,6 @@ namespace MidnightAPI
             set
             {
                 this.orderHeaderSubTotaField = value;
-                this.RaisePropertyChanged("OrderHeaderSubTota");
             }
         }
         
@@ -1031,7 +999,6 @@ namespace MidnightAPI
             set
             {
                 this.cSRIntiField = value;
-                this.RaisePropertyChanged("CSRInti");
             }
         }
         
@@ -1046,7 +1013,6 @@ namespace MidnightAPI
             set
             {
                 this.addressLine1Field = value;
-                this.RaisePropertyChanged("AddressLine1");
             }
         }
         
@@ -1061,7 +1027,6 @@ namespace MidnightAPI
             set
             {
                 this.addressLine2Field = value;
-                this.RaisePropertyChanged("AddressLine2");
             }
         }
         
@@ -1076,7 +1041,6 @@ namespace MidnightAPI
             set
             {
                 this.addressLine3Field = value;
-                this.RaisePropertyChanged("AddressLine3");
             }
         }
         
@@ -1091,7 +1055,6 @@ namespace MidnightAPI
             set
             {
                 this.cityField = value;
-                this.RaisePropertyChanged("City");
             }
         }
         
@@ -1106,7 +1069,6 @@ namespace MidnightAPI
             set
             {
                 this.stateCodeField = value;
-                this.RaisePropertyChanged("StateCode");
             }
         }
         
@@ -1121,7 +1083,6 @@ namespace MidnightAPI
             set
             {
                 this.zipCodeField = value;
-                this.RaisePropertyChanged("ZipCode");
             }
         }
         
@@ -1136,7 +1097,6 @@ namespace MidnightAPI
             set
             {
                 this.orderNumberField = value;
-                this.RaisePropertyChanged("OrderNumber");
             }
         }
         
@@ -1151,7 +1111,6 @@ namespace MidnightAPI
             set
             {
                 this.contactNameField = value;
-                this.RaisePropertyChanged("ContactName");
             }
         }
         
@@ -1166,7 +1125,6 @@ namespace MidnightAPI
             set
             {
                 this.salesRepInitField = value;
-                this.RaisePropertyChanged("SalesRepInit");
             }
         }
         
@@ -1181,7 +1139,6 @@ namespace MidnightAPI
             set
             {
                 this.orderStatusField = value;
-                this.RaisePropertyChanged("OrderStatus");
             }
         }
         
@@ -1196,7 +1153,6 @@ namespace MidnightAPI
             set
             {
                 this.shipToContactField = value;
-                this.RaisePropertyChanged("ShipToContact");
             }
         }
         
@@ -1211,7 +1167,6 @@ namespace MidnightAPI
             set
             {
                 this.shipToNameField = value;
-                this.RaisePropertyChanged("ShipToName");
             }
         }
         
@@ -1226,7 +1181,6 @@ namespace MidnightAPI
             set
             {
                 this.shipToCountryField = value;
-                this.RaisePropertyChanged("ShipToCountry");
             }
         }
         
@@ -1241,7 +1195,6 @@ namespace MidnightAPI
             set
             {
                 this.shipViaField = value;
-                this.RaisePropertyChanged("ShipVia");
             }
         }
         
@@ -1256,7 +1209,6 @@ namespace MidnightAPI
             set
             {
                 this.expectedQtyField = value;
-                this.RaisePropertyChanged("ExpectedQty");
             }
         }
         
@@ -1271,7 +1223,6 @@ namespace MidnightAPI
             set
             {
                 this.orderAmountField = value;
-                this.RaisePropertyChanged("OrderAmount");
             }
         }
         
@@ -1286,7 +1237,6 @@ namespace MidnightAPI
             set
             {
                 this.shippingFeeField = value;
-                this.RaisePropertyChanged("ShippingFee");
             }
         }
         
@@ -1301,7 +1251,6 @@ namespace MidnightAPI
             set
             {
                 this.orderPaidYNField = value;
-                this.RaisePropertyChanged("OrderPaidYN");
             }
         }
         
@@ -1316,1775 +1265,7 @@ namespace MidnightAPI
             set
             {
                 this.discountField = value;
-                this.RaisePropertyChanged("Discount");
             }
-        }
-        
-        public event System.ComponentModel.PropertyChangedEventHandler PropertyChanged;
-        
-        protected void RaisePropertyChanged(string propertyName)
-        {
-            System.ComponentModel.PropertyChangedEventHandler propertyChanged = this.PropertyChanged;
-            if ((propertyChanged != null))
-            {
-                propertyChanged(this, new System.ComponentModel.PropertyChangedEventArgs(propertyName));
-            }
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PurchaseOrderUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public PurchaseOrderUpdateRequest()
-        {
-        }
-        
-        public PurchaseOrderUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PurchaseOrderUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string PurchaseOrderUpdateResult;
-        
-        public PurchaseOrderUpdateResponse()
-        {
-        }
-        
-        public PurchaseOrderUpdateResponse(string PurchaseOrderUpdateResult)
-        {
-            this.PurchaseOrderUpdateResult = PurchaseOrderUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBStatusUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class DJBStatusUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public DJBStatusUpdateRequest()
-        {
-        }
-        
-        public DJBStatusUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBStatusUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class DJBStatusUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string DJBStatusUpdateResult;
-        
-        public DJBStatusUpdateResponse()
-        {
-        }
-        
-        public DJBStatusUpdateResponse(string DJBStatusUpdateResult)
-        {
-            this.DJBStatusUpdateResult = DJBStatusUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventorySummaryDataDump", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventorySummaryDataDumpRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        public InventorySummaryDataDumpRequest()
-        {
-        }
-        
-        public InventorySummaryDataDumpRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventorySummaryDataDumpResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventorySummaryDataDumpResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string InventorySummaryDataDumpResult;
-        
-        public InventorySummaryDataDumpResponse()
-        {
-        }
-        
-        public InventorySummaryDataDumpResponse(string InventorySummaryDataDumpResult)
-        {
-            this.InventorySummaryDataDumpResult = InventorySummaryDataDumpResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderItemReceiptWarehouseList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PurchaseOrderItemReceiptWarehouseListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public PurchaseOrderItemReceiptWarehouseListRequest()
-        {
-        }
-        
-        public PurchaseOrderItemReceiptWarehouseListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderItemReceiptWarehouseListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PurchaseOrderItemReceiptWarehouseListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string PurchaseOrderItemReceiptWarehouseListResult;
-        
-        public PurchaseOrderItemReceiptWarehouseListResponse()
-        {
-        }
-        
-        public PurchaseOrderItemReceiptWarehouseListResponse(string PurchaseOrderItemReceiptWarehouseListResult)
-        {
-            this.PurchaseOrderItemReceiptWarehouseListResult = PurchaseOrderItemReceiptWarehouseListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestTypeList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ItemRequestTypeListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public ItemRequestTypeListRequest()
-        {
-        }
-        
-        public ItemRequestTypeListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestTypeListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ItemRequestTypeListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string ItemRequestTypeListResult;
-        
-        public ItemRequestTypeListResponse()
-        {
-        }
-        
-        public ItemRequestTypeListResponse(string ItemRequestTypeListResult)
-        {
-            this.ItemRequestTypeListResult = ItemRequestTypeListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class DJBListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public DJBListRequest()
-        {
-        }
-        
-        public DJBListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class DJBListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string DJBListResult;
-        
-        public DJBListResponse()
-        {
-        }
-        
-        public DJBListResponse(string DJBListResult)
-        {
-            this.DJBListResult = DJBListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ItemRequestNewRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public ItemRequestNewRequest()
-        {
-        }
-        
-        public ItemRequestNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ItemRequestNewResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string ItemRequestNewResult;
-        
-        public ItemRequestNewResponse()
-        {
-        }
-        
-        public ItemRequestNewResponse(string ItemRequestNewResult)
-        {
-            this.ItemRequestNewResult = ItemRequestNewResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailEstimatedTime", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDetailEstimatedTimeRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDetailEstimatedTimeRequest()
-        {
-        }
-        
-        public OrderVersionDetailEstimatedTimeRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailEstimatedTimeResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDetailEstimatedTimeResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDetailEstimatedTimeResult;
-        
-        public OrderVersionDetailEstimatedTimeResponse()
-        {
-        }
-        
-        public OrderVersionDetailEstimatedTimeResponse(string OrderVersionDetailEstimatedTimeResult)
-        {
-            this.OrderVersionDetailEstimatedTimeResult = OrderVersionDetailEstimatedTimeResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDetailDeleteRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDetailDeleteRequest()
-        {
-        }
-        
-        public OrderVersionDetailDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDetailDeleteResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDetailDeleteResult;
-        
-        public OrderVersionDetailDeleteResponse()
-        {
-        }
-        
-        public OrderVersionDetailDeleteResponse(string OrderVersionDetailDeleteResult)
-        {
-            this.OrderVersionDetailDeleteResult = OrderVersionDetailDeleteResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDropListRequest()
-        {
-        }
-        
-        public OrderVersionDropListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDropListResult;
-        
-        public OrderVersionDropListResponse()
-        {
-        }
-        
-        public OrderVersionDropListResponse(string OrderVersionDropListResult)
-        {
-            this.OrderVersionDropListResult = OrderVersionDropListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropInsertRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDropInsertRequest()
-        {
-        }
-        
-        public OrderVersionDropInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropInsertResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDropInsertResult;
-        
-        public OrderVersionDropInsertResponse()
-        {
-        }
-        
-        public OrderVersionDropInsertResponse(string OrderVersionDropInsertResult)
-        {
-            this.OrderVersionDropInsertResult = OrderVersionDropInsertResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDropUpdateRequest()
-        {
-        }
-        
-        public OrderVersionDropUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDropUpdateResult;
-        
-        public OrderVersionDropUpdateResponse()
-        {
-        }
-        
-        public OrderVersionDropUpdateResponse(string OrderVersionDropUpdateResult)
-        {
-            this.OrderVersionDropUpdateResult = OrderVersionDropUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropDeleteRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionDropDeleteRequest()
-        {
-        }
-        
-        public OrderVersionDropDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionDropDeleteResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionDropDeleteResult;
-        
-        public OrderVersionDropDeleteResponse()
-        {
-        }
-        
-        public OrderVersionDropDeleteResponse(string OrderVersionDropDeleteResult)
-        {
-            this.OrderVersionDropDeleteResult = OrderVersionDropDeleteResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public InventoryItemLotListRequest()
-        {
-        }
-        
-        public InventoryItemLotListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string InventoryItemLotListResult;
-        
-        public InventoryItemLotListResponse()
-        {
-        }
-        
-        public InventoryItemLotListResponse(string InventoryItemLotListResult)
-        {
-            this.InventoryItemLotListResult = InventoryItemLotListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotNewRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public InventoryItemLotNewRequest()
-        {
-        }
-        
-        public InventoryItemLotNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotNewResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string InventoryItemLotNewResult;
-        
-        public InventoryItemLotNewResponse()
-        {
-        }
-        
-        public InventoryItemLotNewResponse(string InventoryItemLotNewResult)
-        {
-            this.InventoryItemLotNewResult = InventoryItemLotNewResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public InventoryItemLotUpdateRequest()
-        {
-        }
-        
-        public InventoryItemLotUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLotUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string InventoryItemLotUpdateResult;
-        
-        public InventoryItemLotUpdateResponse()
-        {
-        }
-        
-        public InventoryItemLotUpdateResponse(string InventoryItemLotUpdateResult)
-        {
-            this.InventoryItemLotUpdateResult = InventoryItemLotUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionInventoryInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionInventoryInsertRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionInventoryInsertRequest()
-        {
-        }
-        
-        public OrderVersionInventoryInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionInventoryInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionInventoryInsertResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionInventoryInsertResult;
-        
-        public OrderVersionInventoryInsertResponse()
-        {
-        }
-        
-        public OrderVersionInventoryInsertResponse(string OrderVersionInventoryInsertResult)
-        {
-            this.OrderVersionInventoryInsertResult = OrderVersionInventoryInsertResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLocationList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLocationListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public InventoryItemLocationListRequest()
-        {
-        }
-        
-        public InventoryItemLocationListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLocationListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class InventoryItemLocationListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string InventoryItemLocationListResult;
-        
-        public InventoryItemLocationListResponse()
-        {
-        }
-        
-        public InventoryItemLocationListResponse(string InventoryItemLocationListResult)
-        {
-            this.InventoryItemLocationListResult = InventoryItemLocationListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="WarehouseList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class WarehouseListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public WarehouseListRequest()
-        {
-        }
-        
-        public WarehouseListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="WarehouseListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class WarehouseListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string WarehouseListResult;
-        
-        public WarehouseListResponse()
-        {
-        }
-        
-        public WarehouseListResponse(string WarehouseListResult)
-        {
-            this.WarehouseListResult = WarehouseListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderBulkImport", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderBulkImportRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderBulkImportRequest()
-        {
-        }
-        
-        public OrderBulkImportRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderBulkImportResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderBulkImportResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderBulkImportResult;
-        
-        public OrderBulkImportResponse()
-        {
-        }
-        
-        public OrderBulkImportResponse(string OrderBulkImportResult)
-        {
-            this.OrderBulkImportResult = OrderBulkImportResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PrintTemplatePreviewPrice", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PrintTemplatePreviewPriceRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public PrintTemplatePreviewPriceRequest()
-        {
-        }
-        
-        public PrintTemplatePreviewPriceRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="PrintTemplatePreviewPriceResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class PrintTemplatePreviewPriceResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string PrintTemplatePreviewPriceResult;
-        
-        public PrintTemplatePreviewPriceResponse()
-        {
-        }
-        
-        public PrintTemplatePreviewPriceResponse(string PrintTemplatePreviewPriceResult)
-        {
-            this.PrintTemplatePreviewPriceResult = PrintTemplatePreviewPriceResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="WideFormatPreviewPrice", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class WideFormatPreviewPriceRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public WideFormatPreviewPriceRequest()
-        {
-        }
-        
-        public WideFormatPreviewPriceRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="WideFormatPreviewPriceResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class WideFormatPreviewPriceResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string WideFormatPreviewPriceResult;
-        
-        public WideFormatPreviewPriceResponse()
-        {
-        }
-        
-        public WideFormatPreviewPriceResponse(string WideFormatPreviewPriceResult)
-        {
-            this.WideFormatPreviewPriceResult = WideFormatPreviewPriceResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestNewRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestNewRequest()
-        {
-        }
-        
-        public RequestNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestNewResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestNewResult;
-        
-        public RequestNewResponse()
-        {
-        }
-        
-        public RequestNewResponse(string RequestNewResult)
-        {
-            this.RequestNewResult = RequestNewResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestListRequest()
-        {
-        }
-        
-        public RequestListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestListResult;
-        
-        public RequestListResponse()
-        {
-        }
-        
-        public RequestListResponse(string RequestListResult)
-        {
-            this.RequestListResult = RequestListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestStatusList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestStatusListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestStatusListRequest()
-        {
-        }
-        
-        public RequestStatusListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestStatusListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestStatusListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestStatusListResult;
-        
-        public RequestStatusListResponse()
-        {
-        }
-        
-        public RequestStatusListResponse(string RequestStatusListResult)
-        {
-            this.RequestStatusListResult = RequestStatusListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestUpdateRequest()
-        {
-        }
-        
-        public RequestUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestUpdateResult;
-        
-        public RequestUpdateResponse()
-        {
-        }
-        
-        public RequestUpdateResponse(string RequestUpdateResult)
-        {
-            this.RequestUpdateResult = RequestUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestDeleteRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestDeleteRequest()
-        {
-        }
-        
-        public RequestDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestDeleteResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestDeleteResult;
-        
-        public RequestDeleteResponse()
-        {
-        }
-        
-        public RequestDeleteResponse(string RequestDeleteResult)
-        {
-            this.RequestDeleteResult = RequestDeleteResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAddAttachment", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestAddAttachmentRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestAddAttachmentRequest()
-        {
-        }
-        
-        public RequestAddAttachmentRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAddAttachmentResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestAddAttachmentResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestAddAttachmentResult;
-        
-        public RequestAddAttachmentResponse()
-        {
-        }
-        
-        public RequestAddAttachmentResponse(string RequestAddAttachmentResult)
-        {
-            this.RequestAddAttachmentResult = RequestAddAttachmentResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateDetailList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateDetailListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public EstimateDetailListRequest()
-        {
-        }
-        
-        public EstimateDetailListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateDetailListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateDetailListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string EstimateDetailListResult;
-        
-        public EstimateDetailListResponse()
-        {
-        }
-        
-        public EstimateDetailListResponse(string EstimateDetailListResult)
-        {
-            this.EstimateDetailListResult = EstimateDetailListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverInsertRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestApproverInsertRequest()
-        {
-        }
-        
-        public RequestApproverInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverInsertResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestApproverInsertResult;
-        
-        public RequestApproverInsertResponse()
-        {
-        }
-        
-        public RequestApproverInsertResponse(string RequestApproverInsertResult)
-        {
-            this.RequestApproverInsertResult = RequestApproverInsertResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestApproverListRequest()
-        {
-        }
-        
-        public RequestApproverListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestApproverListResult;
-        
-        public RequestApproverListResponse()
-        {
-        }
-        
-        public RequestApproverListResponse(string RequestApproverListResult)
-        {
-            this.RequestApproverListResult = RequestApproverListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestApproverUpdateRequest()
-        {
-        }
-        
-        public RequestApproverUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestApproverUpdateResult;
-        
-        public RequestApproverUpdateResponse()
-        {
-        }
-        
-        public RequestApproverUpdateResponse(string RequestApproverUpdateResult)
-        {
-            this.RequestApproverUpdateResult = RequestApproverUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverDeleteRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestApproverDeleteRequest()
-        {
-        }
-        
-        public RequestApproverDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestApproverDeleteResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestApproverDeleteResult;
-        
-        public RequestApproverDeleteResponse()
-        {
-        }
-        
-        public RequestApproverDeleteResponse(string RequestApproverDeleteResult)
-        {
-            this.RequestApproverDeleteResult = RequestApproverDeleteResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAttachmentList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestAttachmentListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public RequestAttachmentListRequest()
-        {
-        }
-        
-        public RequestAttachmentListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAttachmentListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class RequestAttachmentListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string RequestAttachmentListResult;
-        
-        public RequestAttachmentListResponse()
-        {
-        }
-        
-        public RequestAttachmentListResponse(string RequestAttachmentListResult)
-        {
-            this.RequestAttachmentListResult = RequestAttachmentListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CustomerPostageAccountList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class CustomerPostageAccountListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public CustomerPostageAccountListRequest()
-        {
-        }
-        
-        public CustomerPostageAccountListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="CustomerPostageAccountListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class CustomerPostageAccountListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string CustomerPostageAccountListResult;
-        
-        public CustomerPostageAccountListResponse()
-        {
-        }
-        
-        public CustomerPostageAccountListResponse(string CustomerPostageAccountListResult)
-        {
-            this.CustomerPostageAccountListResult = CustomerPostageAccountListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ContactTypeList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ContactTypeListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public ContactTypeListRequest()
-        {
-        }
-        
-        public ContactTypeListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="ContactTypeListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class ContactTypeListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string ContactTypeListResult;
-        
-        public ContactTypeListResponse()
-        {
-        }
-        
-        public ContactTypeListResponse(string ContactTypeListResult)
-        {
-            this.ContactTypeListResult = ContactTypeListResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateInsertRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public EstimateInsertRequest()
-        {
-        }
-        
-        public EstimateInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateInsertResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string EstimateInsertResult;
-        
-        public EstimateInsertResponse()
-        {
-        }
-        
-        public EstimateInsertResponse(string EstimateInsertResult)
-        {
-            this.EstimateInsertResult = EstimateInsertResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateUpdateRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public EstimateUpdateRequest()
-        {
-        }
-        
-        public EstimateUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class EstimateUpdateResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string EstimateUpdateResult;
-        
-        public EstimateUpdateResponse()
-        {
-        }
-        
-        public EstimateUpdateResponse(string EstimateUpdateResult)
-        {
-            this.EstimateUpdateResult = EstimateUpdateResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionOtherJobCostInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionOtherJobCostInsertRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderVersionOtherJobCostInsertRequest()
-        {
-        }
-        
-        public OrderVersionOtherJobCostInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionOtherJobCostInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderVersionOtherJobCostInsertResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderVersionOtherJobCostInsertResult;
-        
-        public OrderVersionOtherJobCostInsertResponse()
-        {
-        }
-        
-        public OrderVersionOtherJobCostInsertResponse(string OrderVersionOtherJobCostInsertResult)
-        {
-            this.OrderVersionOtherJobCostInsertResult = OrderVersionOtherJobCostInsertResult;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderOtherJobCostList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderOtherJobCostListRequest
-    {
-        
-        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
-        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string inputXML;
-        
-        public OrderOtherJobCostListRequest()
-        {
-        }
-        
-        public OrderOtherJobCostListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            this.ValidationSoapHeader = ValidationSoapHeader;
-            this.inputXML = inputXML;
-        }
-    }
-    
-    [System.Diagnostics.DebuggerStepThroughAttribute()]
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
-    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderOtherJobCostListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
-    public partial class OrderOtherJobCostListResponse
-    {
-        
-        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
-        public string OrderOtherJobCostListResult;
-        
-        public OrderOtherJobCostListResponse()
-        {
-        }
-        
-        public OrderOtherJobCostListResponse(string OrderOtherJobCostListResult)
-        {
-            this.OrderOtherJobCostListResult = OrderOtherJobCostListResult;
         }
     }
     
@@ -3173,6 +1354,50 @@ namespace MidnightAPI
         public OrderShipmentNewResponse(string OrderShipmentNewResult)
         {
             this.OrderShipmentNewResult = OrderShipmentNewResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UpdateStandardServicePricing", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class UpdateStandardServicePricingRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public UpdateStandardServicePricingRequest()
+        {
+        }
+        
+        public UpdateStandardServicePricingRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="UpdateStandardServicePricingResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class UpdateStandardServicePricingResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string UpdateStandardServicePricingResult;
+        
+        public UpdateStandardServicePricingResponse()
+        {
+        }
+        
+        public UpdateStandardServicePricingResponse(string UpdateStandardServicePricingResult)
+        {
+            this.UpdateStandardServicePricingResult = UpdateStandardServicePricingResult;
         }
     }
     
@@ -6930,6 +5155,1762 @@ namespace MidnightAPI
         }
     }
     
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PurchaseOrderUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public PurchaseOrderUpdateRequest()
+        {
+        }
+        
+        public PurchaseOrderUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PurchaseOrderUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string PurchaseOrderUpdateResult;
+        
+        public PurchaseOrderUpdateResponse()
+        {
+        }
+        
+        public PurchaseOrderUpdateResponse(string PurchaseOrderUpdateResult)
+        {
+            this.PurchaseOrderUpdateResult = PurchaseOrderUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBStatusUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class DJBStatusUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public DJBStatusUpdateRequest()
+        {
+        }
+        
+        public DJBStatusUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBStatusUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class DJBStatusUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string DJBStatusUpdateResult;
+        
+        public DJBStatusUpdateResponse()
+        {
+        }
+        
+        public DJBStatusUpdateResponse(string DJBStatusUpdateResult)
+        {
+            this.DJBStatusUpdateResult = DJBStatusUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventorySummaryDataDump", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventorySummaryDataDumpRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        public InventorySummaryDataDumpRequest()
+        {
+        }
+        
+        public InventorySummaryDataDumpRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventorySummaryDataDumpResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventorySummaryDataDumpResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string InventorySummaryDataDumpResult;
+        
+        public InventorySummaryDataDumpResponse()
+        {
+        }
+        
+        public InventorySummaryDataDumpResponse(string InventorySummaryDataDumpResult)
+        {
+            this.InventorySummaryDataDumpResult = InventorySummaryDataDumpResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderItemReceiptWarehouseList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PurchaseOrderItemReceiptWarehouseListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public PurchaseOrderItemReceiptWarehouseListRequest()
+        {
+        }
+        
+        public PurchaseOrderItemReceiptWarehouseListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PurchaseOrderItemReceiptWarehouseListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PurchaseOrderItemReceiptWarehouseListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string PurchaseOrderItemReceiptWarehouseListResult;
+        
+        public PurchaseOrderItemReceiptWarehouseListResponse()
+        {
+        }
+        
+        public PurchaseOrderItemReceiptWarehouseListResponse(string PurchaseOrderItemReceiptWarehouseListResult)
+        {
+            this.PurchaseOrderItemReceiptWarehouseListResult = PurchaseOrderItemReceiptWarehouseListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestTypeList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ItemRequestTypeListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public ItemRequestTypeListRequest()
+        {
+        }
+        
+        public ItemRequestTypeListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestTypeListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ItemRequestTypeListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string ItemRequestTypeListResult;
+        
+        public ItemRequestTypeListResponse()
+        {
+        }
+        
+        public ItemRequestTypeListResponse(string ItemRequestTypeListResult)
+        {
+            this.ItemRequestTypeListResult = ItemRequestTypeListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class DJBListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public DJBListRequest()
+        {
+        }
+        
+        public DJBListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="DJBListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class DJBListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string DJBListResult;
+        
+        public DJBListResponse()
+        {
+        }
+        
+        public DJBListResponse(string DJBListResult)
+        {
+            this.DJBListResult = DJBListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ItemRequestNewRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public ItemRequestNewRequest()
+        {
+        }
+        
+        public ItemRequestNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ItemRequestNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ItemRequestNewResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string ItemRequestNewResult;
+        
+        public ItemRequestNewResponse()
+        {
+        }
+        
+        public ItemRequestNewResponse(string ItemRequestNewResult)
+        {
+            this.ItemRequestNewResult = ItemRequestNewResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailEstimatedTime", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDetailEstimatedTimeRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDetailEstimatedTimeRequest()
+        {
+        }
+        
+        public OrderVersionDetailEstimatedTimeRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailEstimatedTimeResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDetailEstimatedTimeResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDetailEstimatedTimeResult;
+        
+        public OrderVersionDetailEstimatedTimeResponse()
+        {
+        }
+        
+        public OrderVersionDetailEstimatedTimeResponse(string OrderVersionDetailEstimatedTimeResult)
+        {
+            this.OrderVersionDetailEstimatedTimeResult = OrderVersionDetailEstimatedTimeResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDetailDeleteRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDetailDeleteRequest()
+        {
+        }
+        
+        public OrderVersionDetailDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDetailDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDetailDeleteResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDetailDeleteResult;
+        
+        public OrderVersionDetailDeleteResponse()
+        {
+        }
+        
+        public OrderVersionDetailDeleteResponse(string OrderVersionDetailDeleteResult)
+        {
+            this.OrderVersionDetailDeleteResult = OrderVersionDetailDeleteResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDropListRequest()
+        {
+        }
+        
+        public OrderVersionDropListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDropListResult;
+        
+        public OrderVersionDropListResponse()
+        {
+        }
+        
+        public OrderVersionDropListResponse(string OrderVersionDropListResult)
+        {
+            this.OrderVersionDropListResult = OrderVersionDropListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropInsertRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDropInsertRequest()
+        {
+        }
+        
+        public OrderVersionDropInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropInsertResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDropInsertResult;
+        
+        public OrderVersionDropInsertResponse()
+        {
+        }
+        
+        public OrderVersionDropInsertResponse(string OrderVersionDropInsertResult)
+        {
+            this.OrderVersionDropInsertResult = OrderVersionDropInsertResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDropUpdateRequest()
+        {
+        }
+        
+        public OrderVersionDropUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDropUpdateResult;
+        
+        public OrderVersionDropUpdateResponse()
+        {
+        }
+        
+        public OrderVersionDropUpdateResponse(string OrderVersionDropUpdateResult)
+        {
+            this.OrderVersionDropUpdateResult = OrderVersionDropUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropDeleteRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionDropDeleteRequest()
+        {
+        }
+        
+        public OrderVersionDropDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionDropDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionDropDeleteResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionDropDeleteResult;
+        
+        public OrderVersionDropDeleteResponse()
+        {
+        }
+        
+        public OrderVersionDropDeleteResponse(string OrderVersionDropDeleteResult)
+        {
+            this.OrderVersionDropDeleteResult = OrderVersionDropDeleteResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public InventoryItemLotListRequest()
+        {
+        }
+        
+        public InventoryItemLotListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string InventoryItemLotListResult;
+        
+        public InventoryItemLotListResponse()
+        {
+        }
+        
+        public InventoryItemLotListResponse(string InventoryItemLotListResult)
+        {
+            this.InventoryItemLotListResult = InventoryItemLotListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotNewRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public InventoryItemLotNewRequest()
+        {
+        }
+        
+        public InventoryItemLotNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotNewResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string InventoryItemLotNewResult;
+        
+        public InventoryItemLotNewResponse()
+        {
+        }
+        
+        public InventoryItemLotNewResponse(string InventoryItemLotNewResult)
+        {
+            this.InventoryItemLotNewResult = InventoryItemLotNewResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public InventoryItemLotUpdateRequest()
+        {
+        }
+        
+        public InventoryItemLotUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLotUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLotUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string InventoryItemLotUpdateResult;
+        
+        public InventoryItemLotUpdateResponse()
+        {
+        }
+        
+        public InventoryItemLotUpdateResponse(string InventoryItemLotUpdateResult)
+        {
+            this.InventoryItemLotUpdateResult = InventoryItemLotUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionInventoryInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionInventoryInsertRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionInventoryInsertRequest()
+        {
+        }
+        
+        public OrderVersionInventoryInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionInventoryInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionInventoryInsertResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionInventoryInsertResult;
+        
+        public OrderVersionInventoryInsertResponse()
+        {
+        }
+        
+        public OrderVersionInventoryInsertResponse(string OrderVersionInventoryInsertResult)
+        {
+            this.OrderVersionInventoryInsertResult = OrderVersionInventoryInsertResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLocationList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLocationListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public InventoryItemLocationListRequest()
+        {
+        }
+        
+        public InventoryItemLocationListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="InventoryItemLocationListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class InventoryItemLocationListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string InventoryItemLocationListResult;
+        
+        public InventoryItemLocationListResponse()
+        {
+        }
+        
+        public InventoryItemLocationListResponse(string InventoryItemLocationListResult)
+        {
+            this.InventoryItemLocationListResult = InventoryItemLocationListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="WarehouseList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class WarehouseListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public WarehouseListRequest()
+        {
+        }
+        
+        public WarehouseListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="WarehouseListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class WarehouseListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string WarehouseListResult;
+        
+        public WarehouseListResponse()
+        {
+        }
+        
+        public WarehouseListResponse(string WarehouseListResult)
+        {
+            this.WarehouseListResult = WarehouseListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderBulkImport", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderBulkImportRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderBulkImportRequest()
+        {
+        }
+        
+        public OrderBulkImportRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderBulkImportResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderBulkImportResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderBulkImportResult;
+        
+        public OrderBulkImportResponse()
+        {
+        }
+        
+        public OrderBulkImportResponse(string OrderBulkImportResult)
+        {
+            this.OrderBulkImportResult = OrderBulkImportResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PrintTemplatePreviewPrice", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PrintTemplatePreviewPriceRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public PrintTemplatePreviewPriceRequest()
+        {
+        }
+        
+        public PrintTemplatePreviewPriceRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="PrintTemplatePreviewPriceResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class PrintTemplatePreviewPriceResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string PrintTemplatePreviewPriceResult;
+        
+        public PrintTemplatePreviewPriceResponse()
+        {
+        }
+        
+        public PrintTemplatePreviewPriceResponse(string PrintTemplatePreviewPriceResult)
+        {
+            this.PrintTemplatePreviewPriceResult = PrintTemplatePreviewPriceResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="WideFormatPreviewPrice", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class WideFormatPreviewPriceRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public WideFormatPreviewPriceRequest()
+        {
+        }
+        
+        public WideFormatPreviewPriceRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="WideFormatPreviewPriceResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class WideFormatPreviewPriceResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string WideFormatPreviewPriceResult;
+        
+        public WideFormatPreviewPriceResponse()
+        {
+        }
+        
+        public WideFormatPreviewPriceResponse(string WideFormatPreviewPriceResult)
+        {
+            this.WideFormatPreviewPriceResult = WideFormatPreviewPriceResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestNew", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestNewRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestNewRequest()
+        {
+        }
+        
+        public RequestNewRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestNewResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestNewResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestNewResult;
+        
+        public RequestNewResponse()
+        {
+        }
+        
+        public RequestNewResponse(string RequestNewResult)
+        {
+            this.RequestNewResult = RequestNewResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestListRequest()
+        {
+        }
+        
+        public RequestListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestListResult;
+        
+        public RequestListResponse()
+        {
+        }
+        
+        public RequestListResponse(string RequestListResult)
+        {
+            this.RequestListResult = RequestListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestStatusList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestStatusListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestStatusListRequest()
+        {
+        }
+        
+        public RequestStatusListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestStatusListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestStatusListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestStatusListResult;
+        
+        public RequestStatusListResponse()
+        {
+        }
+        
+        public RequestStatusListResponse(string RequestStatusListResult)
+        {
+            this.RequestStatusListResult = RequestStatusListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestUpdateRequest()
+        {
+        }
+        
+        public RequestUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestUpdateResult;
+        
+        public RequestUpdateResponse()
+        {
+        }
+        
+        public RequestUpdateResponse(string RequestUpdateResult)
+        {
+            this.RequestUpdateResult = RequestUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestDeleteRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestDeleteRequest()
+        {
+        }
+        
+        public RequestDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestDeleteResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestDeleteResult;
+        
+        public RequestDeleteResponse()
+        {
+        }
+        
+        public RequestDeleteResponse(string RequestDeleteResult)
+        {
+            this.RequestDeleteResult = RequestDeleteResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAddAttachment", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestAddAttachmentRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestAddAttachmentRequest()
+        {
+        }
+        
+        public RequestAddAttachmentRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAddAttachmentResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestAddAttachmentResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestAddAttachmentResult;
+        
+        public RequestAddAttachmentResponse()
+        {
+        }
+        
+        public RequestAddAttachmentResponse(string RequestAddAttachmentResult)
+        {
+            this.RequestAddAttachmentResult = RequestAddAttachmentResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateDetailList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateDetailListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public EstimateDetailListRequest()
+        {
+        }
+        
+        public EstimateDetailListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateDetailListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateDetailListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string EstimateDetailListResult;
+        
+        public EstimateDetailListResponse()
+        {
+        }
+        
+        public EstimateDetailListResponse(string EstimateDetailListResult)
+        {
+            this.EstimateDetailListResult = EstimateDetailListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverInsertRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestApproverInsertRequest()
+        {
+        }
+        
+        public RequestApproverInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverInsertResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestApproverInsertResult;
+        
+        public RequestApproverInsertResponse()
+        {
+        }
+        
+        public RequestApproverInsertResponse(string RequestApproverInsertResult)
+        {
+            this.RequestApproverInsertResult = RequestApproverInsertResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestApproverListRequest()
+        {
+        }
+        
+        public RequestApproverListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestApproverListResult;
+        
+        public RequestApproverListResponse()
+        {
+        }
+        
+        public RequestApproverListResponse(string RequestApproverListResult)
+        {
+            this.RequestApproverListResult = RequestApproverListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestApproverUpdateRequest()
+        {
+        }
+        
+        public RequestApproverUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestApproverUpdateResult;
+        
+        public RequestApproverUpdateResponse()
+        {
+        }
+        
+        public RequestApproverUpdateResponse(string RequestApproverUpdateResult)
+        {
+            this.RequestApproverUpdateResult = RequestApproverUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverDelete", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverDeleteRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestApproverDeleteRequest()
+        {
+        }
+        
+        public RequestApproverDeleteRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestApproverDeleteResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestApproverDeleteResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestApproverDeleteResult;
+        
+        public RequestApproverDeleteResponse()
+        {
+        }
+        
+        public RequestApproverDeleteResponse(string RequestApproverDeleteResult)
+        {
+            this.RequestApproverDeleteResult = RequestApproverDeleteResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAttachmentList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestAttachmentListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public RequestAttachmentListRequest()
+        {
+        }
+        
+        public RequestAttachmentListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="RequestAttachmentListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class RequestAttachmentListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string RequestAttachmentListResult;
+        
+        public RequestAttachmentListResponse()
+        {
+        }
+        
+        public RequestAttachmentListResponse(string RequestAttachmentListResult)
+        {
+            this.RequestAttachmentListResult = RequestAttachmentListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CustomerPostageAccountList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class CustomerPostageAccountListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public CustomerPostageAccountListRequest()
+        {
+        }
+        
+        public CustomerPostageAccountListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="CustomerPostageAccountListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class CustomerPostageAccountListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string CustomerPostageAccountListResult;
+        
+        public CustomerPostageAccountListResponse()
+        {
+        }
+        
+        public CustomerPostageAccountListResponse(string CustomerPostageAccountListResult)
+        {
+            this.CustomerPostageAccountListResult = CustomerPostageAccountListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ContactTypeList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ContactTypeListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public ContactTypeListRequest()
+        {
+        }
+        
+        public ContactTypeListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="ContactTypeListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class ContactTypeListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string ContactTypeListResult;
+        
+        public ContactTypeListResponse()
+        {
+        }
+        
+        public ContactTypeListResponse(string ContactTypeListResult)
+        {
+            this.ContactTypeListResult = ContactTypeListResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateInsertRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public EstimateInsertRequest()
+        {
+        }
+        
+        public EstimateInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateInsertResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string EstimateInsertResult;
+        
+        public EstimateInsertResponse()
+        {
+        }
+        
+        public EstimateInsertResponse(string EstimateInsertResult)
+        {
+            this.EstimateInsertResult = EstimateInsertResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateUpdate", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateUpdateRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public EstimateUpdateRequest()
+        {
+        }
+        
+        public EstimateUpdateRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="EstimateUpdateResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class EstimateUpdateResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string EstimateUpdateResult;
+        
+        public EstimateUpdateResponse()
+        {
+        }
+        
+        public EstimateUpdateResponse(string EstimateUpdateResult)
+        {
+            this.EstimateUpdateResult = EstimateUpdateResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionOtherJobCostInsert", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionOtherJobCostInsertRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderVersionOtherJobCostInsertRequest()
+        {
+        }
+        
+        public OrderVersionOtherJobCostInsertRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderVersionOtherJobCostInsertResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderVersionOtherJobCostInsertResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderVersionOtherJobCostInsertResult;
+        
+        public OrderVersionOtherJobCostInsertResponse()
+        {
+        }
+        
+        public OrderVersionOtherJobCostInsertResponse(string OrderVersionOtherJobCostInsertResult)
+        {
+            this.OrderVersionOtherJobCostInsertResult = OrderVersionOtherJobCostInsertResult;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderOtherJobCostList", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderOtherJobCostListRequest
+    {
+        
+        [System.ServiceModel.MessageHeaderAttribute(Namespace="http://vsmidnight.com/")]
+        public MidnightAPI.ValidationSoapHeader ValidationSoapHeader;
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string inputXML;
+        
+        public OrderOtherJobCostListRequest()
+        {
+        }
+        
+        public OrderOtherJobCostListRequest(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            this.ValidationSoapHeader = ValidationSoapHeader;
+            this.inputXML = inputXML;
+        }
+    }
+    
+    [System.Diagnostics.DebuggerStepThroughAttribute()]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
+    [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+    [System.ServiceModel.MessageContractAttribute(WrapperName="OrderOtherJobCostListResponse", WrapperNamespace="http://vsmidnight.com/", IsWrapped=true)]
+    public partial class OrderOtherJobCostListResponse
+    {
+        
+        [System.ServiceModel.MessageBodyMemberAttribute(Namespace="http://vsmidnight.com/", Order=0)]
+        public string OrderOtherJobCostListResult;
+        
+        public OrderOtherJobCostListResponse()
+        {
+        }
+        
+        public OrderOtherJobCostListResponse(string OrderOtherJobCostListResult)
+        {
+            this.OrderOtherJobCostListResult = OrderOtherJobCostListResult;
+        }
+    }
+    
     [System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.Tools.ServiceModel.Svcutil", "8.0.0")]
     public interface Service1SoapChannel : MidnightAPI.Service1Soap, System.ServiceModel.IClientChannel
     {
@@ -6974,570 +6955,6 @@ namespace MidnightAPI
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> MidnightAPI.Service1Soap.PurchaseOrderUpdateAsync(MidnightAPI.PurchaseOrderUpdateRequest request)
-        {
-            return base.Channel.PurchaseOrderUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> PurchaseOrderUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.PurchaseOrderUpdateRequest inValue = new MidnightAPI.PurchaseOrderUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).PurchaseOrderUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> MidnightAPI.Service1Soap.DJBStatusUpdateAsync(MidnightAPI.DJBStatusUpdateRequest request)
-        {
-            return base.Channel.DJBStatusUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> DJBStatusUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.DJBStatusUpdateRequest inValue = new MidnightAPI.DJBStatusUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).DJBStatusUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> MidnightAPI.Service1Soap.InventorySummaryDataDumpAsync(MidnightAPI.InventorySummaryDataDumpRequest request)
-        {
-            return base.Channel.InventorySummaryDataDumpAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> InventorySummaryDataDumpAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader)
-        {
-            MidnightAPI.InventorySummaryDataDumpRequest inValue = new MidnightAPI.InventorySummaryDataDumpRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            return ((MidnightAPI.Service1Soap)(this)).InventorySummaryDataDumpAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> MidnightAPI.Service1Soap.PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest request)
-        {
-            return base.Channel.PurchaseOrderItemReceiptWarehouseListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest inValue = new MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).PurchaseOrderItemReceiptWarehouseListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> MidnightAPI.Service1Soap.ItemRequestTypeListAsync(MidnightAPI.ItemRequestTypeListRequest request)
-        {
-            return base.Channel.ItemRequestTypeListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> ItemRequestTypeListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.ItemRequestTypeListRequest inValue = new MidnightAPI.ItemRequestTypeListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).ItemRequestTypeListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> MidnightAPI.Service1Soap.DJBListAsync(MidnightAPI.DJBListRequest request)
-        {
-            return base.Channel.DJBListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> DJBListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.DJBListRequest inValue = new MidnightAPI.DJBListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).DJBListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> MidnightAPI.Service1Soap.ItemRequestNewAsync(MidnightAPI.ItemRequestNewRequest request)
-        {
-            return base.Channel.ItemRequestNewAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> ItemRequestNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.ItemRequestNewRequest inValue = new MidnightAPI.ItemRequestNewRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).ItemRequestNewAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> MidnightAPI.Service1Soap.OrderVersionDetailEstimatedTimeAsync(MidnightAPI.OrderVersionDetailEstimatedTimeRequest request)
-        {
-            return base.Channel.OrderVersionDetailEstimatedTimeAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> OrderVersionDetailEstimatedTimeAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDetailEstimatedTimeRequest inValue = new MidnightAPI.OrderVersionDetailEstimatedTimeRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDetailEstimatedTimeAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> MidnightAPI.Service1Soap.OrderVersionDetailDeleteAsync(MidnightAPI.OrderVersionDetailDeleteRequest request)
-        {
-            return base.Channel.OrderVersionDetailDeleteAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> OrderVersionDetailDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDetailDeleteRequest inValue = new MidnightAPI.OrderVersionDetailDeleteRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDetailDeleteAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> MidnightAPI.Service1Soap.OrderVersionDropListAsync(MidnightAPI.OrderVersionDropListRequest request)
-        {
-            return base.Channel.OrderVersionDropListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> OrderVersionDropListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDropListRequest inValue = new MidnightAPI.OrderVersionDropListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> MidnightAPI.Service1Soap.OrderVersionDropInsertAsync(MidnightAPI.OrderVersionDropInsertRequest request)
-        {
-            return base.Channel.OrderVersionDropInsertAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> OrderVersionDropInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDropInsertRequest inValue = new MidnightAPI.OrderVersionDropInsertRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropInsertAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> MidnightAPI.Service1Soap.OrderVersionDropUpdateAsync(MidnightAPI.OrderVersionDropUpdateRequest request)
-        {
-            return base.Channel.OrderVersionDropUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> OrderVersionDropUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDropUpdateRequest inValue = new MidnightAPI.OrderVersionDropUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> MidnightAPI.Service1Soap.OrderVersionDropDeleteAsync(MidnightAPI.OrderVersionDropDeleteRequest request)
-        {
-            return base.Channel.OrderVersionDropDeleteAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> OrderVersionDropDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionDropDeleteRequest inValue = new MidnightAPI.OrderVersionDropDeleteRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropDeleteAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> MidnightAPI.Service1Soap.InventoryItemLotListAsync(MidnightAPI.InventoryItemLotListRequest request)
-        {
-            return base.Channel.InventoryItemLotListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> InventoryItemLotListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.InventoryItemLotListRequest inValue = new MidnightAPI.InventoryItemLotListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> MidnightAPI.Service1Soap.InventoryItemLotNewAsync(MidnightAPI.InventoryItemLotNewRequest request)
-        {
-            return base.Channel.InventoryItemLotNewAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> InventoryItemLotNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.InventoryItemLotNewRequest inValue = new MidnightAPI.InventoryItemLotNewRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotNewAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> MidnightAPI.Service1Soap.InventoryItemLotUpdateAsync(MidnightAPI.InventoryItemLotUpdateRequest request)
-        {
-            return base.Channel.InventoryItemLotUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> InventoryItemLotUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.InventoryItemLotUpdateRequest inValue = new MidnightAPI.InventoryItemLotUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotUpdateAsync(inValue);
-        }
-        
-        public System.Threading.Tasks.Task<string> _GetWebServiceVersionAsync()
-        {
-            return base.Channel._GetWebServiceVersionAsync();
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> MidnightAPI.Service1Soap.OrderVersionInventoryInsertAsync(MidnightAPI.OrderVersionInventoryInsertRequest request)
-        {
-            return base.Channel.OrderVersionInventoryInsertAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> OrderVersionInventoryInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionInventoryInsertRequest inValue = new MidnightAPI.OrderVersionInventoryInsertRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionInventoryInsertAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> MidnightAPI.Service1Soap.InventoryItemLocationListAsync(MidnightAPI.InventoryItemLocationListRequest request)
-        {
-            return base.Channel.InventoryItemLocationListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> InventoryItemLocationListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.InventoryItemLocationListRequest inValue = new MidnightAPI.InventoryItemLocationListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLocationListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> MidnightAPI.Service1Soap.WarehouseListAsync(MidnightAPI.WarehouseListRequest request)
-        {
-            return base.Channel.WarehouseListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> WarehouseListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.WarehouseListRequest inValue = new MidnightAPI.WarehouseListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).WarehouseListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> MidnightAPI.Service1Soap.OrderBulkImportAsync(MidnightAPI.OrderBulkImportRequest request)
-        {
-            return base.Channel.OrderBulkImportAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> OrderBulkImportAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderBulkImportRequest inValue = new MidnightAPI.OrderBulkImportRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderBulkImportAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> MidnightAPI.Service1Soap.PrintTemplatePreviewPriceAsync(MidnightAPI.PrintTemplatePreviewPriceRequest request)
-        {
-            return base.Channel.PrintTemplatePreviewPriceAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> PrintTemplatePreviewPriceAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.PrintTemplatePreviewPriceRequest inValue = new MidnightAPI.PrintTemplatePreviewPriceRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).PrintTemplatePreviewPriceAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> MidnightAPI.Service1Soap.WideFormatPreviewPriceAsync(MidnightAPI.WideFormatPreviewPriceRequest request)
-        {
-            return base.Channel.WideFormatPreviewPriceAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> WideFormatPreviewPriceAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.WideFormatPreviewPriceRequest inValue = new MidnightAPI.WideFormatPreviewPriceRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).WideFormatPreviewPriceAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> MidnightAPI.Service1Soap.RequestNewAsync(MidnightAPI.RequestNewRequest request)
-        {
-            return base.Channel.RequestNewAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> RequestNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestNewRequest inValue = new MidnightAPI.RequestNewRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestNewAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> MidnightAPI.Service1Soap.RequestListAsync(MidnightAPI.RequestListRequest request)
-        {
-            return base.Channel.RequestListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> RequestListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestListRequest inValue = new MidnightAPI.RequestListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> MidnightAPI.Service1Soap.RequestStatusListAsync(MidnightAPI.RequestStatusListRequest request)
-        {
-            return base.Channel.RequestStatusListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> RequestStatusListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestStatusListRequest inValue = new MidnightAPI.RequestStatusListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestStatusListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> MidnightAPI.Service1Soap.RequestUpdateAsync(MidnightAPI.RequestUpdateRequest request)
-        {
-            return base.Channel.RequestUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> RequestUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestUpdateRequest inValue = new MidnightAPI.RequestUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> MidnightAPI.Service1Soap.RequestDeleteAsync(MidnightAPI.RequestDeleteRequest request)
-        {
-            return base.Channel.RequestDeleteAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> RequestDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestDeleteRequest inValue = new MidnightAPI.RequestDeleteRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestDeleteAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> MidnightAPI.Service1Soap.RequestAddAttachmentAsync(MidnightAPI.RequestAddAttachmentRequest request)
-        {
-            return base.Channel.RequestAddAttachmentAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> RequestAddAttachmentAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestAddAttachmentRequest inValue = new MidnightAPI.RequestAddAttachmentRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestAddAttachmentAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> MidnightAPI.Service1Soap.EstimateDetailListAsync(MidnightAPI.EstimateDetailListRequest request)
-        {
-            return base.Channel.EstimateDetailListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> EstimateDetailListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.EstimateDetailListRequest inValue = new MidnightAPI.EstimateDetailListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).EstimateDetailListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> MidnightAPI.Service1Soap.RequestApproverInsertAsync(MidnightAPI.RequestApproverInsertRequest request)
-        {
-            return base.Channel.RequestApproverInsertAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> RequestApproverInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestApproverInsertRequest inValue = new MidnightAPI.RequestApproverInsertRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestApproverInsertAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> MidnightAPI.Service1Soap.RequestApproverListAsync(MidnightAPI.RequestApproverListRequest request)
-        {
-            return base.Channel.RequestApproverListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> RequestApproverListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestApproverListRequest inValue = new MidnightAPI.RequestApproverListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestApproverListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> MidnightAPI.Service1Soap.RequestApproverUpdateAsync(MidnightAPI.RequestApproverUpdateRequest request)
-        {
-            return base.Channel.RequestApproverUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> RequestApproverUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestApproverUpdateRequest inValue = new MidnightAPI.RequestApproverUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestApproverUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> MidnightAPI.Service1Soap.RequestApproverDeleteAsync(MidnightAPI.RequestApproverDeleteRequest request)
-        {
-            return base.Channel.RequestApproverDeleteAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> RequestApproverDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestApproverDeleteRequest inValue = new MidnightAPI.RequestApproverDeleteRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestApproverDeleteAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> MidnightAPI.Service1Soap.RequestAttachmentListAsync(MidnightAPI.RequestAttachmentListRequest request)
-        {
-            return base.Channel.RequestAttachmentListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> RequestAttachmentListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.RequestAttachmentListRequest inValue = new MidnightAPI.RequestAttachmentListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).RequestAttachmentListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> MidnightAPI.Service1Soap.CustomerPostageAccountListAsync(MidnightAPI.CustomerPostageAccountListRequest request)
-        {
-            return base.Channel.CustomerPostageAccountListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> CustomerPostageAccountListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.CustomerPostageAccountListRequest inValue = new MidnightAPI.CustomerPostageAccountListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).CustomerPostageAccountListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> MidnightAPI.Service1Soap.ContactTypeListAsync(MidnightAPI.ContactTypeListRequest request)
-        {
-            return base.Channel.ContactTypeListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> ContactTypeListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.ContactTypeListRequest inValue = new MidnightAPI.ContactTypeListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).ContactTypeListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> MidnightAPI.Service1Soap.EstimateInsertAsync(MidnightAPI.EstimateInsertRequest request)
-        {
-            return base.Channel.EstimateInsertAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> EstimateInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.EstimateInsertRequest inValue = new MidnightAPI.EstimateInsertRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).EstimateInsertAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> MidnightAPI.Service1Soap.EstimateUpdateAsync(MidnightAPI.EstimateUpdateRequest request)
-        {
-            return base.Channel.EstimateUpdateAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> EstimateUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.EstimateUpdateRequest inValue = new MidnightAPI.EstimateUpdateRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).EstimateUpdateAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> MidnightAPI.Service1Soap.OrderVersionOtherJobCostInsertAsync(MidnightAPI.OrderVersionOtherJobCostInsertRequest request)
-        {
-            return base.Channel.OrderVersionOtherJobCostInsertAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> OrderVersionOtherJobCostInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderVersionOtherJobCostInsertRequest inValue = new MidnightAPI.OrderVersionOtherJobCostInsertRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderVersionOtherJobCostInsertAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
-        System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> MidnightAPI.Service1Soap.OrderOtherJobCostListAsync(MidnightAPI.OrderOtherJobCostListRequest request)
-        {
-            return base.Channel.OrderOtherJobCostListAsync(request);
-        }
-        
-        public System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> OrderOtherJobCostListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
-        {
-            MidnightAPI.OrderOtherJobCostListRequest inValue = new MidnightAPI.OrderOtherJobCostListRequest();
-            inValue.ValidationSoapHeader = ValidationSoapHeader;
-            inValue.inputXML = inputXML;
-            return ((MidnightAPI.Service1Soap)(this)).OrderOtherJobCostListAsync(inValue);
-        }
-        
-        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
         System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostUpdateResponse> MidnightAPI.Service1Soap.OrderVersionOtherJobCostUpdateAsync(MidnightAPI.OrderVersionOtherJobCostUpdateRequest request)
         {
             return base.Channel.OrderVersionOtherJobCostUpdateAsync(request);
@@ -7563,6 +6980,20 @@ namespace MidnightAPI
             inValue.ValidationSoapHeader = ValidationSoapHeader;
             inValue.inputXML = inputXML;
             return ((MidnightAPI.Service1Soap)(this)).OrderShipmentNewAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.UpdateStandardServicePricingResponse> MidnightAPI.Service1Soap.UpdateStandardServicePricingAsync(MidnightAPI.UpdateStandardServicePricingRequest request)
+        {
+            return base.Channel.UpdateStandardServicePricingAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.UpdateStandardServicePricingResponse> UpdateStandardServicePricingAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.UpdateStandardServicePricingRequest inValue = new MidnightAPI.UpdateStandardServicePricingRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).UpdateStandardServicePricingAsync(inValue);
         }
         
         [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
@@ -8758,6 +8189,570 @@ namespace MidnightAPI
             return ((MidnightAPI.Service1Soap)(this)).PurchaseOrderListAsync(inValue);
         }
         
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> MidnightAPI.Service1Soap.PurchaseOrderUpdateAsync(MidnightAPI.PurchaseOrderUpdateRequest request)
+        {
+            return base.Channel.PurchaseOrderUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderUpdateResponse> PurchaseOrderUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.PurchaseOrderUpdateRequest inValue = new MidnightAPI.PurchaseOrderUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).PurchaseOrderUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> MidnightAPI.Service1Soap.DJBStatusUpdateAsync(MidnightAPI.DJBStatusUpdateRequest request)
+        {
+            return base.Channel.DJBStatusUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.DJBStatusUpdateResponse> DJBStatusUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.DJBStatusUpdateRequest inValue = new MidnightAPI.DJBStatusUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).DJBStatusUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> MidnightAPI.Service1Soap.InventorySummaryDataDumpAsync(MidnightAPI.InventorySummaryDataDumpRequest request)
+        {
+            return base.Channel.InventorySummaryDataDumpAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.InventorySummaryDataDumpResponse> InventorySummaryDataDumpAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader)
+        {
+            MidnightAPI.InventorySummaryDataDumpRequest inValue = new MidnightAPI.InventorySummaryDataDumpRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            return ((MidnightAPI.Service1Soap)(this)).InventorySummaryDataDumpAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> MidnightAPI.Service1Soap.PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest request)
+        {
+            return base.Channel.PurchaseOrderItemReceiptWarehouseListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.PurchaseOrderItemReceiptWarehouseListResponse> PurchaseOrderItemReceiptWarehouseListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest inValue = new MidnightAPI.PurchaseOrderItemReceiptWarehouseListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).PurchaseOrderItemReceiptWarehouseListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> MidnightAPI.Service1Soap.ItemRequestTypeListAsync(MidnightAPI.ItemRequestTypeListRequest request)
+        {
+            return base.Channel.ItemRequestTypeListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.ItemRequestTypeListResponse> ItemRequestTypeListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.ItemRequestTypeListRequest inValue = new MidnightAPI.ItemRequestTypeListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).ItemRequestTypeListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> MidnightAPI.Service1Soap.DJBListAsync(MidnightAPI.DJBListRequest request)
+        {
+            return base.Channel.DJBListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.DJBListResponse> DJBListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.DJBListRequest inValue = new MidnightAPI.DJBListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).DJBListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> MidnightAPI.Service1Soap.ItemRequestNewAsync(MidnightAPI.ItemRequestNewRequest request)
+        {
+            return base.Channel.ItemRequestNewAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.ItemRequestNewResponse> ItemRequestNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.ItemRequestNewRequest inValue = new MidnightAPI.ItemRequestNewRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).ItemRequestNewAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> MidnightAPI.Service1Soap.OrderVersionDetailEstimatedTimeAsync(MidnightAPI.OrderVersionDetailEstimatedTimeRequest request)
+        {
+            return base.Channel.OrderVersionDetailEstimatedTimeAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailEstimatedTimeResponse> OrderVersionDetailEstimatedTimeAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDetailEstimatedTimeRequest inValue = new MidnightAPI.OrderVersionDetailEstimatedTimeRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDetailEstimatedTimeAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> MidnightAPI.Service1Soap.OrderVersionDetailDeleteAsync(MidnightAPI.OrderVersionDetailDeleteRequest request)
+        {
+            return base.Channel.OrderVersionDetailDeleteAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDetailDeleteResponse> OrderVersionDetailDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDetailDeleteRequest inValue = new MidnightAPI.OrderVersionDetailDeleteRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDetailDeleteAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> MidnightAPI.Service1Soap.OrderVersionDropListAsync(MidnightAPI.OrderVersionDropListRequest request)
+        {
+            return base.Channel.OrderVersionDropListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropListResponse> OrderVersionDropListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDropListRequest inValue = new MidnightAPI.OrderVersionDropListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> MidnightAPI.Service1Soap.OrderVersionDropInsertAsync(MidnightAPI.OrderVersionDropInsertRequest request)
+        {
+            return base.Channel.OrderVersionDropInsertAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropInsertResponse> OrderVersionDropInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDropInsertRequest inValue = new MidnightAPI.OrderVersionDropInsertRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropInsertAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> MidnightAPI.Service1Soap.OrderVersionDropUpdateAsync(MidnightAPI.OrderVersionDropUpdateRequest request)
+        {
+            return base.Channel.OrderVersionDropUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropUpdateResponse> OrderVersionDropUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDropUpdateRequest inValue = new MidnightAPI.OrderVersionDropUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> MidnightAPI.Service1Soap.OrderVersionDropDeleteAsync(MidnightAPI.OrderVersionDropDeleteRequest request)
+        {
+            return base.Channel.OrderVersionDropDeleteAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionDropDeleteResponse> OrderVersionDropDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionDropDeleteRequest inValue = new MidnightAPI.OrderVersionDropDeleteRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionDropDeleteAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> MidnightAPI.Service1Soap.InventoryItemLotListAsync(MidnightAPI.InventoryItemLotListRequest request)
+        {
+            return base.Channel.InventoryItemLotListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotListResponse> InventoryItemLotListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.InventoryItemLotListRequest inValue = new MidnightAPI.InventoryItemLotListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> MidnightAPI.Service1Soap.InventoryItemLotNewAsync(MidnightAPI.InventoryItemLotNewRequest request)
+        {
+            return base.Channel.InventoryItemLotNewAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotNewResponse> InventoryItemLotNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.InventoryItemLotNewRequest inValue = new MidnightAPI.InventoryItemLotNewRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotNewAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> MidnightAPI.Service1Soap.InventoryItemLotUpdateAsync(MidnightAPI.InventoryItemLotUpdateRequest request)
+        {
+            return base.Channel.InventoryItemLotUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLotUpdateResponse> InventoryItemLotUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.InventoryItemLotUpdateRequest inValue = new MidnightAPI.InventoryItemLotUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLotUpdateAsync(inValue);
+        }
+        
+        public System.Threading.Tasks.Task<string> _GetWebServiceVersionAsync()
+        {
+            return base.Channel._GetWebServiceVersionAsync();
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> MidnightAPI.Service1Soap.OrderVersionInventoryInsertAsync(MidnightAPI.OrderVersionInventoryInsertRequest request)
+        {
+            return base.Channel.OrderVersionInventoryInsertAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionInventoryInsertResponse> OrderVersionInventoryInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionInventoryInsertRequest inValue = new MidnightAPI.OrderVersionInventoryInsertRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionInventoryInsertAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> MidnightAPI.Service1Soap.InventoryItemLocationListAsync(MidnightAPI.InventoryItemLocationListRequest request)
+        {
+            return base.Channel.InventoryItemLocationListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.InventoryItemLocationListResponse> InventoryItemLocationListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.InventoryItemLocationListRequest inValue = new MidnightAPI.InventoryItemLocationListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).InventoryItemLocationListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> MidnightAPI.Service1Soap.WarehouseListAsync(MidnightAPI.WarehouseListRequest request)
+        {
+            return base.Channel.WarehouseListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.WarehouseListResponse> WarehouseListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.WarehouseListRequest inValue = new MidnightAPI.WarehouseListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).WarehouseListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> MidnightAPI.Service1Soap.OrderBulkImportAsync(MidnightAPI.OrderBulkImportRequest request)
+        {
+            return base.Channel.OrderBulkImportAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderBulkImportResponse> OrderBulkImportAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderBulkImportRequest inValue = new MidnightAPI.OrderBulkImportRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderBulkImportAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> MidnightAPI.Service1Soap.PrintTemplatePreviewPriceAsync(MidnightAPI.PrintTemplatePreviewPriceRequest request)
+        {
+            return base.Channel.PrintTemplatePreviewPriceAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.PrintTemplatePreviewPriceResponse> PrintTemplatePreviewPriceAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.PrintTemplatePreviewPriceRequest inValue = new MidnightAPI.PrintTemplatePreviewPriceRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).PrintTemplatePreviewPriceAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> MidnightAPI.Service1Soap.WideFormatPreviewPriceAsync(MidnightAPI.WideFormatPreviewPriceRequest request)
+        {
+            return base.Channel.WideFormatPreviewPriceAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.WideFormatPreviewPriceResponse> WideFormatPreviewPriceAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.WideFormatPreviewPriceRequest inValue = new MidnightAPI.WideFormatPreviewPriceRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).WideFormatPreviewPriceAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> MidnightAPI.Service1Soap.RequestNewAsync(MidnightAPI.RequestNewRequest request)
+        {
+            return base.Channel.RequestNewAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestNewResponse> RequestNewAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestNewRequest inValue = new MidnightAPI.RequestNewRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestNewAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> MidnightAPI.Service1Soap.RequestListAsync(MidnightAPI.RequestListRequest request)
+        {
+            return base.Channel.RequestListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestListResponse> RequestListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestListRequest inValue = new MidnightAPI.RequestListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> MidnightAPI.Service1Soap.RequestStatusListAsync(MidnightAPI.RequestStatusListRequest request)
+        {
+            return base.Channel.RequestStatusListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestStatusListResponse> RequestStatusListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestStatusListRequest inValue = new MidnightAPI.RequestStatusListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestStatusListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> MidnightAPI.Service1Soap.RequestUpdateAsync(MidnightAPI.RequestUpdateRequest request)
+        {
+            return base.Channel.RequestUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestUpdateResponse> RequestUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestUpdateRequest inValue = new MidnightAPI.RequestUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> MidnightAPI.Service1Soap.RequestDeleteAsync(MidnightAPI.RequestDeleteRequest request)
+        {
+            return base.Channel.RequestDeleteAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestDeleteResponse> RequestDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestDeleteRequest inValue = new MidnightAPI.RequestDeleteRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestDeleteAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> MidnightAPI.Service1Soap.RequestAddAttachmentAsync(MidnightAPI.RequestAddAttachmentRequest request)
+        {
+            return base.Channel.RequestAddAttachmentAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestAddAttachmentResponse> RequestAddAttachmentAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestAddAttachmentRequest inValue = new MidnightAPI.RequestAddAttachmentRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestAddAttachmentAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> MidnightAPI.Service1Soap.EstimateDetailListAsync(MidnightAPI.EstimateDetailListRequest request)
+        {
+            return base.Channel.EstimateDetailListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.EstimateDetailListResponse> EstimateDetailListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.EstimateDetailListRequest inValue = new MidnightAPI.EstimateDetailListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).EstimateDetailListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> MidnightAPI.Service1Soap.RequestApproverInsertAsync(MidnightAPI.RequestApproverInsertRequest request)
+        {
+            return base.Channel.RequestApproverInsertAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverInsertResponse> RequestApproverInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestApproverInsertRequest inValue = new MidnightAPI.RequestApproverInsertRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestApproverInsertAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> MidnightAPI.Service1Soap.RequestApproverListAsync(MidnightAPI.RequestApproverListRequest request)
+        {
+            return base.Channel.RequestApproverListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverListResponse> RequestApproverListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestApproverListRequest inValue = new MidnightAPI.RequestApproverListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestApproverListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> MidnightAPI.Service1Soap.RequestApproverUpdateAsync(MidnightAPI.RequestApproverUpdateRequest request)
+        {
+            return base.Channel.RequestApproverUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverUpdateResponse> RequestApproverUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestApproverUpdateRequest inValue = new MidnightAPI.RequestApproverUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestApproverUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> MidnightAPI.Service1Soap.RequestApproverDeleteAsync(MidnightAPI.RequestApproverDeleteRequest request)
+        {
+            return base.Channel.RequestApproverDeleteAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestApproverDeleteResponse> RequestApproverDeleteAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestApproverDeleteRequest inValue = new MidnightAPI.RequestApproverDeleteRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestApproverDeleteAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> MidnightAPI.Service1Soap.RequestAttachmentListAsync(MidnightAPI.RequestAttachmentListRequest request)
+        {
+            return base.Channel.RequestAttachmentListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.RequestAttachmentListResponse> RequestAttachmentListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.RequestAttachmentListRequest inValue = new MidnightAPI.RequestAttachmentListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).RequestAttachmentListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> MidnightAPI.Service1Soap.CustomerPostageAccountListAsync(MidnightAPI.CustomerPostageAccountListRequest request)
+        {
+            return base.Channel.CustomerPostageAccountListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.CustomerPostageAccountListResponse> CustomerPostageAccountListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.CustomerPostageAccountListRequest inValue = new MidnightAPI.CustomerPostageAccountListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).CustomerPostageAccountListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> MidnightAPI.Service1Soap.ContactTypeListAsync(MidnightAPI.ContactTypeListRequest request)
+        {
+            return base.Channel.ContactTypeListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.ContactTypeListResponse> ContactTypeListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.ContactTypeListRequest inValue = new MidnightAPI.ContactTypeListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).ContactTypeListAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> MidnightAPI.Service1Soap.EstimateInsertAsync(MidnightAPI.EstimateInsertRequest request)
+        {
+            return base.Channel.EstimateInsertAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.EstimateInsertResponse> EstimateInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.EstimateInsertRequest inValue = new MidnightAPI.EstimateInsertRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).EstimateInsertAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> MidnightAPI.Service1Soap.EstimateUpdateAsync(MidnightAPI.EstimateUpdateRequest request)
+        {
+            return base.Channel.EstimateUpdateAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.EstimateUpdateResponse> EstimateUpdateAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.EstimateUpdateRequest inValue = new MidnightAPI.EstimateUpdateRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).EstimateUpdateAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> MidnightAPI.Service1Soap.OrderVersionOtherJobCostInsertAsync(MidnightAPI.OrderVersionOtherJobCostInsertRequest request)
+        {
+            return base.Channel.OrderVersionOtherJobCostInsertAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderVersionOtherJobCostInsertResponse> OrderVersionOtherJobCostInsertAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderVersionOtherJobCostInsertRequest inValue = new MidnightAPI.OrderVersionOtherJobCostInsertRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderVersionOtherJobCostInsertAsync(inValue);
+        }
+        
+        [System.ComponentModel.EditorBrowsableAttribute(System.ComponentModel.EditorBrowsableState.Advanced)]
+        System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> MidnightAPI.Service1Soap.OrderOtherJobCostListAsync(MidnightAPI.OrderOtherJobCostListRequest request)
+        {
+            return base.Channel.OrderOtherJobCostListAsync(request);
+        }
+        
+        public System.Threading.Tasks.Task<MidnightAPI.OrderOtherJobCostListResponse> OrderOtherJobCostListAsync(MidnightAPI.ValidationSoapHeader ValidationSoapHeader, string inputXML)
+        {
+            MidnightAPI.OrderOtherJobCostListRequest inValue = new MidnightAPI.OrderOtherJobCostListRequest();
+            inValue.ValidationSoapHeader = ValidationSoapHeader;
+            inValue.inputXML = inputXML;
+            return ((MidnightAPI.Service1Soap)(this)).OrderOtherJobCostListAsync(inValue);
+        }
+        
         public virtual System.Threading.Tasks.Task OpenAsync()
         {
             return System.Threading.Tasks.Task.Factory.FromAsync(((System.ServiceModel.ICommunicationObject)(this)).BeginOpen(null, null), new System.Action<System.IAsyncResult>(((System.ServiceModel.ICommunicationObject)(this)).EndOpen));
@@ -8779,6 +8774,7 @@ namespace MidnightAPI
                 result.ReaderQuotas = System.Xml.XmlDictionaryReaderQuotas.Max;
                 result.MaxReceivedMessageSize = int.MaxValue;
                 result.AllowCookies = true;
+                result.Security.Mode = System.ServiceModel.BasicHttpSecurityMode.Transport;
                 return result;
             }
             if ((endpointConfiguration == EndpointConfiguration.Service1Soap12))
@@ -8787,11 +8783,11 @@ namespace MidnightAPI
                 System.ServiceModel.Channels.TextMessageEncodingBindingElement textBindingElement = new System.ServiceModel.Channels.TextMessageEncodingBindingElement();
                 textBindingElement.MessageVersion = System.ServiceModel.Channels.MessageVersion.CreateVersion(System.ServiceModel.EnvelopeVersion.Soap12, System.ServiceModel.Channels.AddressingVersion.None);
                 result.Elements.Add(textBindingElement);
-                System.ServiceModel.Channels.HttpTransportBindingElement httpBindingElement = new System.ServiceModel.Channels.HttpTransportBindingElement();
-                httpBindingElement.AllowCookies = true;
-                httpBindingElement.MaxBufferSize = int.MaxValue;
-                httpBindingElement.MaxReceivedMessageSize = int.MaxValue;
-                result.Elements.Add(httpBindingElement);
+                System.ServiceModel.Channels.HttpsTransportBindingElement httpsBindingElement = new System.ServiceModel.Channels.HttpsTransportBindingElement();
+                httpsBindingElement.AllowCookies = true;
+                httpsBindingElement.MaxBufferSize = int.MaxValue;
+                httpsBindingElement.MaxReceivedMessageSize = int.MaxValue;
+                result.Elements.Add(httpsBindingElement);
                 return result;
             }
             throw new System.InvalidOperationException(string.Format("Could not find endpoint with name \'{0}\'.", endpointConfiguration));
@@ -8801,11 +8797,11 @@ namespace MidnightAPI
         {
             if ((endpointConfiguration == EndpointConfiguration.Service1Soap))
             {
-                return new System.ServiceModel.EndpointAddress("http://ws.vsmidnight.com/Service1.asmx");
+                return new System.ServiceModel.EndpointAddress("https://api.vsmidnight.com/service1.asmx");
             }
             if ((endpointConfiguration == EndpointConfiguration.Service1Soap12))
             {
-                return new System.ServiceModel.EndpointAddress("http://ws.vsmidnight.com/Service1.asmx");
+                return new System.ServiceModel.EndpointAddress("https://api.vsmidnight.com/service1.asmx");
             }
             throw new System.InvalidOperationException(string.Format("Could not find endpoint with name \'{0}\'.", endpointConfiguration));
         }
