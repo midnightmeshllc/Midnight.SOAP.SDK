@@ -13,6 +13,7 @@
 - **Full Midnight SOAP API Wrapper**: Retrieve, update, and insert any data supported by the Midnight SOAP API, including orders, inventory, customers, and more.
 - **Strongly-Typed Requests**: Uses strongly-typed request objects to ensure type safety and reduce runtime errors caused by string concatenated XML inputs.
 - **Strongly-Typed Responses**: Converts Midnight API XML response strings into strongly-typed C# models.
+- **Sandbox and Production**: Utilize this one package to do testing in your sandbox site and then switch the client configuration easily to production.
 - **User-Defined Fields Support**: The SDK provides a flexible UserDefinedFields class, where each UDF property (UDF1 to UDF30) is implemented using the `UDFValue` class. This allows each field to accept and serialize values as string, decimal, integer, date, or time, ensuring correct XML formatting for both requests and responses. The UDFValue class handles type conversion and serializes the value as the text content of the corresponding <UDF*> XML tag.
 - **Testing** : Includes comprehensive unit tests for all services and request/response objects, ensuring reliability and correctness.
 - **Logging**: Integrated logging for diagnostics and debugging using Serilog.
@@ -47,10 +48,12 @@ Install-Package Midnight.SOAP.SDK
 ## Usage
 
 ### 0. Soap Client Configuration
+This package now lets you switch between your Sandbox and Production site APIs, just by switching the `SoapClientType` inside `SoapClient.Configure()` and by ensuring you pass the correct API key from one site or the other. By default, not explcitly passing a `SoapClientType` here will default to the Production site, so as to not break previously existing integrations using the production SDK. 
 ```csharp
 using Midnight.SOAP.SDK.Utilities;
 
-var soapClient = SoapClient.Configure();
+var soapClient = SoapClient.Configure(SoapClientType.Production);
+// var soapClient = SoapClient.Configure(SoapClientType.Sandbox);
 ```
 
 ### 1. Service Initializations
@@ -85,6 +88,7 @@ var vendorContactService = new VendorContactService(soapClient);
 ### 2. Authentication
 **IMPORTANT: Never expose your developer token in client-side code or public repositories. Use a secrets manager or json configuration files that are in the .gitignore file**
 - So long as your team has purchased API access from PrintReach for Midnight MIS, you can find your dev token in Admin Settings > Global Settings > Site Token.
+- Keep in mind that your Sandbox vs Production sites have their own API dev tokens. Ensure you pass in the correct one for the `SoapClientType` you set in `SoapClient.Configure()`
 ```csharp
 var validationHeader = await authService.AuthenticateAsync("your-dev-token");
 ```
@@ -177,7 +181,7 @@ using Midnight.SOAP.SDK.Utilities;
 using Midnight.SOAP.SDK.CommonObjects;
 using Midnight.SOAP.SDK.RequestObjects.OrderInputs;
 
-var soapClient = SoapClient.Configure();
+var soapClient = SoapClient.Configure(SoapClientType.Production);
 var authService = new AuthenticationService(soapClient);
 var orderService = new OrderService(soapClient);
 var validationHeader = await authService.AuthenticateAsync("your-dev-token");
